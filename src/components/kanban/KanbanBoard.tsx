@@ -10,8 +10,9 @@ import {
 import { useEffect, useState } from 'react';
 import { useGetTasks } from '@/queries';
 import Column from '@/components/kanban/Column';
+import { COLUMNS_TASK_STATUS } from '@/constants';
 
-const columns = ['to-do', 'in-progress', 'review', 'completed'];
+
 
 export default function KanbanBoard() {
   const { data = [], isLoading } = useGetTasks();
@@ -57,7 +58,7 @@ export default function KanbanBoard() {
     const newColumns: Array<(string | null)[]> = [[], [], [], []];
 
     data.forEach(task => {
-      const colIdx = columns.indexOf(task.status);
+      const colIdx = COLUMNS_TASK_STATUS.indexOf(task.status);
       if (colIdx !== -1) {
         newColumns[colIdx].push(task.id);
       }
@@ -101,7 +102,7 @@ export default function KanbanBoard() {
     <div>
       <DndContext  sensors={sensors} onDragEnd={handleDragEnd}>
         <div className="grid gap-6 grid-cols-[repeat(auto-fit,minmax(260px,1fr))]">
-          {columns.map((label, colIdx) => (
+          {COLUMNS_TASK_STATUS.map((label, colIdx) => (
             <Column
               key={colIdx}
               title={label}
