@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { Noto_Sans, Poppins } from 'next/font/google'
 import './globals.css'
+import { SidebarProvider } from '@/components/ui/sidebar'
+import { AppSidebar } from '@/components/layout/app-sidebar'
+import { PageHeader } from '@/components/layout/page-header'
 
 export const poppins = Poppins({
   subsets: ['latin', 'latin-ext'],
@@ -29,7 +32,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${poppins.variable} ${notoSans.variable} antialiased`}>
-        {children}
+        <SidebarProvider>
+          <AppSidebar />
+          <main>
+            <PageHeader />
+            {children}
+          </main>
+        </SidebarProvider>
       </body>
     </html>
   )
