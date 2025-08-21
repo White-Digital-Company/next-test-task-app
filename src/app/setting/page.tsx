@@ -8,7 +8,7 @@ export default function Page() {
     <div className="flex flex-col h-full lg:mr-[320px] gap-8">
       <div className="flex-1">
         <div className="mb-[27px]">
-          <h1 className="font-medium text-xl text-accent-foreground">My Tasks</h1>
+          <h1 className="font-medium text-xl text-accent-foreground">Settings</h1>
           <CurrentDate />
         </div>
 
