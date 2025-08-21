@@ -1,22 +1,24 @@
 'use client';
-import { Button, CurrentDate } from '@/components/ui';
+import { Button } from '@/components/ui';
 import { ProfileForm, ProgressAvatar } from '@/components/profile';
+import { CurrentDate } from '@/components/shared';
 
 export default function Page() {
   return (
     <div className="flex flex-col h-full lg:mr-[320px] gap-8">
       <div className="flex-1">
         <div className="mb-[27px]">
-          <h1 className="font-medium text-[20px] text-accent-foreground">My Tasks</h1>
+          <h1 className="font-medium text-xl text-accent-foreground">My Tasks</h1>
           <CurrentDate />
         </div>
 
         <ProfileForm />
       </div>
 
-      <div className="absolute right-0 top-0 h-full p-6 flex flex-col justify-between w-[320px] bg-sidebar pb-[26px] pt-[40px] pl-[24px] max-lg:hidden">
+      <div
+        className="absolute right-0 top-0 h-full p-6 flex flex-col justify-between w-[320px] bg-sidebar pb-[26px] pt-10 pl-6 max-lg:hidden">
         <div className="w-full">
-          <h2 className="text-[20px] font-medium mb-1">My Profile</h2>
+          <h2 className="text-xl font-medium mb-1">My Profile</h2>
           <p className="text-sm text-primary mb-4">75% completed your profile</p>
 
           <div className="flex justify-center mb-4">

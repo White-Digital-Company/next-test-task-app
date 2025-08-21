@@ -32,7 +32,7 @@ export const Sidebar = () => {
         >
           С
         </div>
-        <h1 className={'text-[20px] font-semibold'}>TESTAPP</h1>
+        <h1 className={'text-xl font-semibold'}>TESTAPP</h1>
       </div>
 
       <nav className="flex flex-col gap-4 flex-1 ">
