@@ -1,22 +1,43 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary-green: #64c882;
+  --primary-green-hover: #5eb06f;
+  --danger-red: #d23d3d;
+  --danger-red-hover: #c63f3f;
+  --text-dark: #121212;
+  --text-light-gray: #aaaaaa;
+  --text-label: #666666;
+  --text-disabled: #dddddd;
+  --card-text: #12121299;
+  --bg: #f7f9fd;
+  --bg-gray: #c4c4c4;
+  --bg-disabled: #f5f6f8;
+  --input-text: #000000;
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+  --white: #ffffff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary-green: var(--primary-green);
+  --color-primary-green-hover: var(--primary-green-hover);
+  --color-danger-red: var(--danger-red);
+  --color-danger-red-hover: var(--danger-red-hover);
+  --color-text-dark: var(--text-dark);
+  --color-text-light-gray: var(--text-light-gray);
+  --color-text-label: var(--text-label);
+  --color-text-disabled: var(--text-disabled);
+  --color-card-text: var(--card-text);
+  --color-bg: var(--bg);
+  --color-bg-gray: var(--bg-gray);
+  --color-bg-disabled: var(--bg-disabled);
+  --color-input-text: var(--input-text);
+  --color-input-bg: var(--input-bg);
+  --color-input-border: var(--input-border);
+  --color-white: var(--white);
+  --font-poppins: var(--font-poppins);
+  --font-noto-sans: var(--font-noto-sans);
 }
 
 body {
