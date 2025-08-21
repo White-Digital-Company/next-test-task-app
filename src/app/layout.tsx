@@ -4,6 +4,7 @@ import './globals.css'
 import { SidebarProvider } from '@/components/ui/sidebar'
 import { AppSidebar } from '@/components/layout/app-sidebar'
 import { PageHeader } from '@/components/layout/page-header'
+import Providers from './providers'
 
 export const poppins = Poppins({
   subsets: ['latin', 'latin-ext'],
@@ -32,13 +33,15 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${poppins.variable} ${notoSans.variable} antialiased`}>
-        <SidebarProvider>
-          <AppSidebar />
-          <main>
-            <PageHeader />
-            {children}
-          </main>
-        </SidebarProvider>
+        <Providers>
+          <SidebarProvider>
+            <AppSidebar />
+            <main>
+              <PageHeader />
+              {children}
+            </main>
+          </SidebarProvider>
+        </Providers>
       </body>
     </html>
   )
