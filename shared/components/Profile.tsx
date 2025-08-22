@@ -5,14 +5,15 @@ import { Separator } from '@/components/ui/separator';
 import { getFakeUser } from '../lib/getFakeUser';
 import ProfileProgress from './ProfileProgress';
 import { getColor } from '../lib/getColor';
+import { UserInfoI } from '@/types/userinfo';
 
 interface Props {
+  userInfo: UserInfoI;
   className?: string;
 }
 
-export const Profile: React.FC<Props> = ({ className }) => {
-  const fakeUser = getFakeUser();
-  const textColor = getColor(fakeUser.percentage)
+export const Profile: React.FC<Props> = ({ userInfo, className }) => {
+  const textColor = getColor(userInfo.percentage)
   const colorMap: Record<string, string> = {
     red: 'text-red-500',
     orange: 'text-orange-500',
@@ -25,9 +26,9 @@ export const Profile: React.FC<Props> = ({ className }) => {
   return (
     <div className={cn('flex flex-col p-6', className)}>
       <p className='text-xl capitalize font-medium mb-1'>my profile</p>
-      <p className={cn('text-sm mb-9', textClass)}>{fakeUser.percentage}% completed your profile</p>
+      <p className={cn('text-sm mb-9', textClass)}>{userInfo.percentage}% completed your profile</p>
 
-      <ProfileProgress userInfo={fakeUser} />
+      <ProfileProgress userInfo={userInfo} />
 
       <Separator className='bg-[#F5F6FA]' />
       <div className='mt-auto'>
