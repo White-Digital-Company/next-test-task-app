@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation'
 export const PageHeader = () => {
   const pathname = usePathname()
 
-  const title = pathname.startsWith(ROUTES.DASHBOARD)
+  const title = pathname.startsWith(ROUTES.SETTINGS)
     ? 'Settings'
     : pathname.startsWith(ROUTES.DASHBOARD)
       ? 'My Tasks'
