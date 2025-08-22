@@ -5,7 +5,6 @@
 
 :root {
   --primary-green: #64c882;
-  --primary-green-hover: #5eb06f;
   --danger-red: #d23d3d;
   --danger-red-hover: #c63f3f;
   --text-dark: #121212;
@@ -28,8 +27,8 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
+  --primary: var(--primary-green);
+  --primary-foreground: var(--white);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
@@ -57,7 +56,6 @@
 
 @theme inline {
   --color-primary-green: var(--primary-green);
-  --color-primary-green-hover: var(--primary-green-hover);
   --color-danger-red: var(--danger-red);
   --color-danger-red-hover: var(--danger-red-hover);
   --color-text-dark: var(--text-dark);

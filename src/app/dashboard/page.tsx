@@ -1,4 +1,4 @@
-import { TaskList } from '@/features/task-list/task-list'
+import { TaskList } from '@/features/task-list'
 import { getTasks } from '@/services/get-tasks'
 import {
   QueryClient,
