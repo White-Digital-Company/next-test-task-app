@@ -6,7 +6,6 @@
 :root {
   --primary-green: #64c882;
   --danger-red: #d23d3d;
-  --danger-red-hover: #c63f3f;
   --text-dark: #121212;
   --text-light-gray: #aaaaaa;
   --text-label: #666666;
@@ -35,7 +34,7 @@
   --muted-foreground: oklch(0.556 0 0);
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
+  --destructive: var(--danger-red);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
