@@ -1,5 +1,4 @@
 'use client'
-
 import { getTasks } from '@/services/get-tasks'
 import { Task } from '@/types/tasks'
 import { useQuery } from '@tanstack/react-query'

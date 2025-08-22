@@ -1,4 +1,4 @@
-import { TaskList } from '@/features/task-list'
+import { TaskBoard } from '@/features/task-board'
 import { getTasks } from '@/services/get-tasks'
 import {
   QueryClient,
@@ -16,7 +16,7 @@ export default async function DashboardPage() {
 
   return (
     <HydrationBoundary state={dehydrate(queryClient)}>
-      <TaskList />
+      <TaskBoard />
     </HydrationBoundary>
   )
 }
