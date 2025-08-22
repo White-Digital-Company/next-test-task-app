@@ -1,7 +1,7 @@
 import React from 'react';
 import { NavMenuList } from '../constants/navMenuList';
 import NavLink from './NavLink';
-import { cn } from '../lib/utils';
+import { cn } from '@/shared/lib/utils';
 
 interface Props {
   className?: string;

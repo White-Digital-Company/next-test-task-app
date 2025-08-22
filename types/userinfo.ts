@@ -1,5 +1,7 @@
 export interface UserInfoI {
-  avaUrl?: string;
+  id: number;
   userName: string;
   email: string;
+  percentage: number;
+  avaUrl?: string;
 }

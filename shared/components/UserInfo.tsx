@@ -1,6 +1,7 @@
 import React from 'react';
-import { cn } from '../lib/utils';
+import { cn } from '@/shared/lib/utils';
 import { UserInfoI } from '@/types/userinfo';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 
 interface Props {
   userInfo: UserInfoI;
@@ -10,12 +11,14 @@ interface Props {
 export const UserInfo: React.FC<Props> = ({ userInfo, className }) => {
   return (
     <div className={cn('text-black flex gap-4', className)}>
-      <div className='rounded-full w-8 h-8 bg-gray-400'>
-        {userInfo.avaUrl && <img src={userInfo.avaUrl} alt={`User ${userInfo.userName} avatar`} />}
-      </div>
+      <Avatar>
+        <AvatarImage src={userInfo.avaUrl} />
+        <AvatarFallback className='bg-[#C4C4C4]'></AvatarFallback>
+      </Avatar>
+
       <div className='flex flex-col justify-between'>
         <p className='text-black text-xs'>{userInfo.userName}</p>
-        <a href={`mailto:${userInfo.email}`} className='text-gray-300 text-[10px]'>
+        <a href={`mailto:${userInfo.email}`} className='text-secondary text-[10px]'>
           {userInfo.email}
         </a>
       </div>

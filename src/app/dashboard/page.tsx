@@ -1,12 +1,9 @@
+import { PageHeader } from '@/shared/components/PageHeader';
+
 export default function Dashboard() {
   return (
-    <>
-      <main className='min-h-[100vh]'>
-        <h2>My Tasks</h2>
-        <p className='text-green-500'>
-          Thursday, <span className='text-gray-500'>29 May 2025</span>
-        </p>
-      </main>
-    </>
+    <main className='min-h-[100vh] bg-[#F7F9FD] w-full py-10 px-8'>
+      <PageHeader title='My tasks' />
+    </main>
   );
 }
