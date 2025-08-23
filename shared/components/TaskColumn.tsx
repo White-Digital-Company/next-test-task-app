@@ -21,7 +21,7 @@ export const TaskColumn: React.FC<Props> = ({ status, tasks, maxLength, classNam
       <p className='capitalize mb-4'>
         {columnTitle} ({tasks.length})
       </p>
-      <div className='flex flex-col gap-6'>
+      <div className='flex flex-col gap-4'>
         {tasks.map((task) => (
           <TaskCard key={task.id} task={task} />
         ))}

@@ -26,7 +26,7 @@ export default function RootLayout({
     <html lang='en'>
       <body className={cn('flex', poppinsReg.variable)}>
         <TanstackProvider>
-          <SidebarProvider defaultOpen={true} className='w-[220px] app-sidebar'>
+          <SidebarProvider className='w-[220px] app-sidebar'>
             <AppSidebar />
           </SidebarProvider>
           {children}

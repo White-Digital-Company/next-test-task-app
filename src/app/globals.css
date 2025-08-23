@@ -6,8 +6,10 @@
 * {
   font-family: var(--font-poppins), sans-serif;
 }
+
 html {
   scroll-behavior: smooth;
+  background-color: red;
 }
 
 @media screen and (prefers-reduced-motion: reduce) {
@@ -166,7 +168,7 @@ html {
 }
 @media (max-width: 1000px) {
   .grid-container {
-    overflow-x: scroll;
+    /* overflow-x: scroll; */
     min-width: 980px;
   }
 }
@@ -174,5 +176,10 @@ html {
 @media (max-width: 1140px) {
   .app-sidebar {
     display: none;
+  }
+}
+@media (max-width: 1380px) {
+  .auto-cols-size {
+    grid-auto-columns: auto;
   }
 }

@@ -6,7 +6,7 @@ export async function getTasks(): Promise<ITask[]> {
     throw new Error('NEXT_PUBLIC_BASE_URL is not defined');
   }
 
-  const res = await fetch(`${base}/task2s`, { cache: 'no-store' });
+  const res = await fetch(`${base}/tasks`, { cache: 'no-store' });
 
   if (!res.ok) {
     let details = '';

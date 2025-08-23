@@ -40,8 +40,8 @@ export const Dashboard: React.FC<Props> = ({ className }) => {
   );
 
   return (
-    <div className={cn('px-6 grid-container', className)}>
-      <div className='grid grid-flow-col auto-cols-[minmax(260px,1fr)] gap-4 sm:auto-cols-auto'>
+    <div className={cn('px-6 grid-container ', className)}>
+      <div className='grid grid-flow-col auto-cols-[minmax(260px,1fr)] gap-4 auto-cols-size '>
         <TaskColumn status={TaskStatus.ToDo} tasks={toDoTasks} maxLength={maxLength} />
         <TaskColumn status={TaskStatus.InProgress} tasks={inProgressTasks} maxLength={maxLength} />
         <TaskColumn status={TaskStatus.Review} tasks={reviewTasks} maxLength={maxLength} />
