@@ -14,11 +14,11 @@ import {
   AvatarImage,
 } from '../ui'
 import { usePathname } from 'next/navigation'
-import { cn } from '@/lib/utils'
+import { cn } from '@/shared/lib/utils'
 import Link from 'next/link'
 import { Logo } from '..'
-import { USER_INFO } from '@/constants/mock-user'
-import { NAV_ITEMS } from '@/constants/nav-items'
+import { USER_INFO } from '@/shared/constants/mock-user'
+import { NAV_ITEMS } from '@/shared/constants/nav-items'
 
 export const AppSidebar = () => {
   const pathname = usePathname()

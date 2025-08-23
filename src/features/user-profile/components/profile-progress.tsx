@@ -1,5 +1,5 @@
 import { FC } from 'react'
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui'
+import { Avatar, AvatarFallback, AvatarImage } from '@/shared/components/ui'
 
 interface Props {
   progress: number

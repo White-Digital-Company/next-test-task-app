@@ -1,5 +1,5 @@
 import { TaskBoard } from '@/features/task-board'
-import { getTasks } from '@/services/get-tasks'
+import { getTasks } from '@/shared/services/get-tasks'
 import {
   QueryClient,
   dehydrate,

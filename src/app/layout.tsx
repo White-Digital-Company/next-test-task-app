@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import { Noto_Sans, Poppins } from 'next/font/google'
 import './globals.css'
-import { SidebarProvider } from '@/components/ui/sidebar'
-import { AppSidebar } from '@/components/layout/app-sidebar'
-import { PageHeader } from '@/components/layout/page-header'
+import { SidebarProvider } from '@/shared/components/ui/sidebar'
+import { AppSidebar } from '@/shared/components/layout/app-sidebar'
+import { PageHeader } from '@/shared/components/layout/page-header'
 import Providers from './providers'
 
 export const poppins = Poppins({

@@ -6,8 +6,8 @@ import {
   useSensor,
   useSensors,
 } from '@dnd-kit/core'
-import { Task } from '@/types/tasks'
-import { useIsMobile } from '@/hooks/use-mobile'
+import { Task } from '@/shared/types/tasks'
+import { useIsMobile } from '@/shared/hooks/use-mobile'
 
 export const useTaskDragAndDrop = (data?: Task[]) => {
   const [tasks, setTasks] = useState<Task[]>([])

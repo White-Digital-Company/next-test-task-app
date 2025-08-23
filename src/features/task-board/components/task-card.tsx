@@ -6,9 +6,9 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from '@/components/ui'
-import { Task } from '@/types/tasks'
-import { formatDate } from '@/utils/date'
+} from '@/shared/components/ui'
+import { Task } from '@/shared/types/tasks'
+import { formatDate } from '@/shared/utils/date'
 import { Clock, MoreHorizontal } from 'lucide-react'
 import { FC } from 'react'
 import { Avatars } from './avatars'

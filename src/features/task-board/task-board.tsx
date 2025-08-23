@@ -1,5 +1,5 @@
 'use client'
-import { StatusType, Task } from '@/types/tasks'
+import { StatusType, Task } from '@/shared/types/tasks'
 import { DndContext } from '@dnd-kit/core'
 import { Column } from './components/column'
 import { useGetTasks } from './hooks/use-get-tasks'

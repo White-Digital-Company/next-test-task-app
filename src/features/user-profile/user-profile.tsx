@@ -1,4 +1,4 @@
-import { USER_INFO } from '@/constants/mock-user'
+import { USER_INFO } from '@/shared/constants/mock-user'
 import {
   Sidebar,
   SidebarHeader,
@@ -6,7 +6,7 @@ import {
   SidebarFooter,
   Button,
   Separator,
-} from '../../components/ui'
+} from '../../shared/components/ui'
 import { ProfileProgress } from './components/profile-progress'
 
 export const UserProfile = () => {

@@ -1,5 +1,5 @@
-import { DashboardIcon } from '@/components/icons/dashboard-icon'
-import { SettingsIcon } from '@/components/icons/settings-icon'
+import { DashboardIcon } from '@/shared/components/icons/dashboard-icon'
+import { SettingsIcon } from '@/shared/components/icons/settings-icon'
 import { ROUTES } from './routes'
 
 export const NAV_ITEMS = [

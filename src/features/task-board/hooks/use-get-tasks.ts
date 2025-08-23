@@ -1,6 +1,6 @@
 'use client'
-import { getTasks } from '@/services/get-tasks'
-import { Task } from '@/types/tasks'
+import { getTasks } from '@/shared/services/get-tasks'
+import { Task } from '@/shared/types/tasks'
 import { useQuery } from '@tanstack/react-query'
 
 export const useGetTasks = () => {

@@ -1,9 +1,9 @@
-import { Task } from '@/types/tasks'
+import { Task } from '@/shared/types/tasks'
 import { FC } from 'react'
 import { TaskCard } from './task-card'
 import { useDroppable } from '@dnd-kit/core'
 import { DropSlot } from './drop-slot'
-import { useIsMobile } from '@/hooks/use-mobile'
+import { useIsMobile } from '@/shared/hooks/use-mobile'
 
 interface Props {
   title: string

@@ -1,6 +1,6 @@
 'use client'
-import { ROUTES } from '@/constants/routes'
-import { formatToday } from '@/utils/date'
+import { ROUTES } from '@/shared/constants/routes'
+import { formatToday } from '@/shared/utils/date'
 import { usePathname } from 'next/navigation'
 
 export const PageHeader = () => {
