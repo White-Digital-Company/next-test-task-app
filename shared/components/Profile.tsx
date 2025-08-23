@@ -5,22 +5,22 @@ import { Separator } from '@/components/ui/separator';
 import { getFakeUser } from '../lib/getFakeUser';
 import ProfileProgress from './ProfileProgress';
 import { getColor } from '../lib/getColor';
-import { UserInfoI } from '@/types/userinfo';
+import { IUserInfo } from '@/types/userinfo';
 
 interface Props {
-  userInfo: UserInfoI;
+  userInfo: IUserInfo;
   className?: string;
 }
 
 export const Profile: React.FC<Props> = ({ userInfo, className }) => {
-  const textColor = getColor(userInfo.percentage)
+  const textColor = getColor(userInfo.percentage);
   const colorMap: Record<string, string> = {
     red: 'text-red-500',
     orange: 'text-orange-500',
     '#ecc94b': 'text-yellow-500',
     green: 'text-green-600',
   };
-  
+
   const textClass = colorMap[textColor] ?? 'text-foreground';
 
   return (

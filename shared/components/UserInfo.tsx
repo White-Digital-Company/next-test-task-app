@@ -1,17 +1,17 @@
 import React from 'react';
 import { cn } from '@/shared/lib/utils';
-import { UserInfoI } from '@/types/userinfo';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { IUserInfo } from '@/types/userinfo';
 
 interface Props {
-  userInfo: UserInfoI;
+  userInfo: IUserInfo;
   className?: string;
 }
 
 export const UserInfo: React.FC<Props> = ({ userInfo, className }) => {
   return (
-    <div className={cn('text-black flex gap-4', className)}>
-      <Avatar>
+    <div className={cn('text-black flex gap-4 items-center', className)}>
+      <Avatar className='hover:scale-140 transition-transform duration-200 ease-in-out'>
         <AvatarImage src={userInfo.avaUrl} />
         <AvatarFallback className='bg-[#C4C4C4]'></AvatarFallback>
       </Avatar>

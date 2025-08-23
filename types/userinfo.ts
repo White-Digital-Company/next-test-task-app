@@ -1,4 +1,4 @@
-export interface UserInfoI {
+export interface IUserInfo {
   id: number;
   userName: string;
   email: string;
