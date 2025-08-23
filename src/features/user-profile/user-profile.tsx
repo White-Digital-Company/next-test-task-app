@@ -12,7 +12,7 @@ import { ProfileProgress } from './components/profile-progress'
 export const UserProfile = () => {
   return (
     <>
-      <aside className="hidden lg:block">
+      <aside className="hidden w-78 lg:block">
         <Sidebar side="right" className="bg-white w-78">
           <SidebarHeader className="pt-10 font-poppins pb-6 pl-7">
             <h2 className="font-medium text-xl text-text-dark">My profile</h2>

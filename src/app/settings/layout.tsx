@@ -10,5 +10,5 @@ export default function SettingsLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
-  return <section>{children}</section>
+  return <section className="w-full flex">{children}</section>
 }

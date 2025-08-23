@@ -36,7 +36,7 @@ export default function RootLayout({
         <Providers>
           <SidebarProvider>
             <AppSidebar />
-            <main>
+            <main className="w-full">
               <PageHeader />
               {children}
             </main>
