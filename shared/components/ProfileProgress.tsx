@@ -1,11 +1,11 @@
 import React from 'react';
 // import { Card, CardContent } from "@/components/ui/card";
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { UserInfoI } from '@/types/userinfo';
+import { Avatar, AvatarFallback, AvatarImage } from '@/shared/components/ui/avatar';
 import { getColor } from '../lib/getColor';
+import { IUserInfo } from '@/types/userinfo';
 
 interface ProfileProgressProps {
-  userInfo: UserInfoI;
+  userInfo: IUserInfo;
 }
 
 const ProfileProgress: React.FC<ProfileProgressProps> = ({ userInfo }) => {
@@ -15,7 +15,7 @@ const ProfileProgress: React.FC<ProfileProgressProps> = ({ userInfo }) => {
   const offset = circumference - (userInfo.percentage / 100) * circumference;
 
   return (
-    <div className='flex flex-col items-center justify-center p-6'>
+    <div className='flex flex-col items-center justify-center p-6 '>
       <div className='relative flex items-center justify-center'>
         <svg width={120} height={120} className='-rotate-90'>
           <circle

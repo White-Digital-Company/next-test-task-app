@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { Poppins } from 'next/font/google';
 import './globals.css';
 import { cn } from '../../shared/lib/utils';
-import { Aside } from '@/shared/components/Aside';
 import { TanstackProvider } from '@/shared/components/providers/tanstackProvider';
+import { SidebarProvider } from '@/shared/components/ui/sidebar';
+import { AppSidebar } from '@/shared/components/AppSidebar';
 
 const poppinsReg = Poppins({
   weight: ['400', '500', '600', '700', '800', '900'],
@@ -25,7 +26,9 @@ export default function RootLayout({
     <html lang='en'>
       <body className={cn('flex', poppinsReg.variable)}>
         <TanstackProvider>
-          <Aside />
+          <SidebarProvider defaultOpen={true} className='w-[220px] app-sidebar'>
+            <AppSidebar />
+          </SidebarProvider>
           {children}
         </TanstackProvider>
       </body>

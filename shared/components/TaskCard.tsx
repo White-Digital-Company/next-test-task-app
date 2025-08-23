@@ -2,7 +2,7 @@ import React from 'react';
 import { cn } from '@/shared/lib/utils';
 import { Clock4, Ellipsis } from 'lucide-react';
 import { Button } from './ui/button';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Avatar, AvatarFallback, AvatarImage } from '@/shared/components/ui/avatar';
 import { formateDate } from '../lib/formateDate';
 import { ITask, TaskStatus } from '@/types/task';
 
@@ -17,7 +17,7 @@ export const TaskCard: React.FC<Props> = ({ task, className }) => {
   return (
     <div
       className={cn(
-        'bg-white rounded-lg max-w-65 min-h-54 p-4 flex flex-col hover:scale-110 transition-transform duration-400 ease-in-out hover:shadow-xs',
+        'bg-white rounded-lg min-h-54 p-4 flex flex-col hover:scale-105 transition-transform duration-400 ease-in-out hover:shadow-xs',
         className
       )}
     >
@@ -34,10 +34,9 @@ export const TaskCard: React.FC<Props> = ({ task, className }) => {
             'min-w-21 h-7 bg-[#64C882] hover:bg-[#519665] pointer rounded-sm cursor-pointer',
             task.status === TaskStatus.Completed && 'bg-[#F5F6F8] hover:bg-[#F5F6F8] text-[#DDDDDD]'
           )}
-          
         >
           <Clock4 className='w-4 h-4' />
-          <span className='text-[12px] pb-[1px]'>{date}</span>
+          <span className='text-[12px]'>{date}</span>
         </Button>
 
         <div className='flex'>

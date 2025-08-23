@@ -1,7 +1,7 @@
 import React from 'react';
 import { cn } from '@/shared/lib/utils';
 import { Button } from './ui/button';
-import { Separator } from '@/components/ui/separator';
+import { Separator } from '@/shared/components/ui/separator';
 import { getFakeUser } from '../lib/getFakeUser';
 import ProfileProgress from './ProfileProgress';
 import { getColor } from '../lib/getColor';
