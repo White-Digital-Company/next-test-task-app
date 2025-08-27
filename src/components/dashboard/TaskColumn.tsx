@@ -2,7 +2,7 @@
 
 import { Task } from '@/types';
 import { TaskCard } from './TaskCard';
-import { TaskCardLoader } from './TaskCardLoader';
+import { TaskCardLoader } from '../ui/TaskCardLoader';
 
 interface TaskColumnProps {
   title: string;
