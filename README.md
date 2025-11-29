@@ -31,9 +31,41 @@ This test is to evaluate:
    ```bash
    pnpm install
    ```
-3. Do all the tasks.
-4. Create PR to main and send the link to it back for review.
-5. Screen recordings can be provided any way.
+3. Create `.env.local` file in the root directory:
+   ```bash
+   NEXT_PUBLIC_API_URL=https://683857ff2c55e01d184cee44.mockapi.io/api/v1
+   ```
+4. Run the development server:
+   ```bash
+   pnpm dev
+   ```
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+6. Create PR to main and send the link to it back for review.
+7. Screen recordings can be provided any way.
+
+### Implementation Details
+
+- **Two Screens Implemented:**
+  - Task List Screen (`/`) - Displays all tasks in a responsive grid layout
+  - Task Detail Screen (`/tasks/[id]`) - Shows detailed information about a specific task
+
+- **Technologies Used:**
+  - Next.js 15 with App Router
+  - TypeScript
+  - Tailwind CSS v4
+  - shadcn/ui components (Button, Card, Badge, Skeleton)
+  - Tanstack Query v5 for data fetching
+  - Custom hooks: `useTasks()` and `useTask(id)`
+  - Environment variables for API configuration
+  - Responsive design for mobile and desktop
+
+- **Features:**
+  - Loading states with skeleton loaders
+  - Error handling with retry functionality
+  - Responsive grid layout (1 column mobile, 2 columns tablet, 3 columns desktop)
+  - Task filtering by status and priority with badges
+  - Date formatting with date-fns
+  - Smooth transitions and hover effects
 
 ### Acceptance Criteria
 
