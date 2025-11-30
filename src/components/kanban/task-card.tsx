@@ -34,7 +34,7 @@ export function TaskCard({ task }: TaskCardProps) {
   }));
 
   return (
-    <div className="bg-white rounded-lg border border-gray-200 p-4 mb-3 hover:shadow-md transition-shadow">
+    <div className="bg-white rounded-lg border border-gray-200 p-3 sm:p-4 mb-3 hover:shadow-md transition-shadow">
       <div className="flex items-start justify-between mb-3">
         <div className="flex-1">
           <div className="flex items-center gap-2 mb-2">

@@ -7,31 +7,37 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { format } from "date-fns";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 
 export default function SettingsPage() {
   const [name, setName] = useState("User Random");
   const [password, setPassword] = useState("");
 
-  const dayName = format(new Date(), "EEEE");
+  const { dayName, fullDate } = useMemo(() => {
+    const now = new Date();
+    return {
+      dayName: format(now, "EEEE"),
+      fullDate: format(now, "d MMMM yyyy"),
+    };
+  }, []);
 
   return (
-    <div className="flex h-screen bg-gray-50">
+    <div className="flex h-screen bg-gray-50 overflow-hidden">
       <MobileMenu />
       <Sidebar />
-      <div className="flex-1 flex overflow-hidden">
-        <main className="flex-1 overflow-auto">
-          <div className="p-4 sm:p-6 lg:p-8 w-full">
-            <div className="mb-8">
-              <h1 className="text-2xl font-bold text-gray-900 mb-2">Settings</h1>
-              <p className="text-sm text-gray-600">
+      <div className="flex-1 flex overflow-hidden min-w-0">
+        <main className="flex-1 overflow-auto min-w-0 md:pl-0 pl-16">
+          <div className="p-4 sm:p-6 lg:p-8 w-full max-w-full">
+            <div className="mb-6 sm:mb-8">
+              <h1 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">Settings</h1>
+              <p className="text-xs sm:text-sm text-gray-600">
                 <span className="text-green-600 font-medium">{dayName}</span>
                 {", "}
-                {format(new Date(), "d MMMM yyyy")}
+                {fullDate}
               </p>
             </div>
 
-            <div className="bg-white rounded-lg border border-gray-200 p-6 space-y-6">
+            <div className="bg-white rounded-lg border border-gray-200 p-4 sm:p-6 space-y-4 sm:space-y-6">
               <div className="space-y-2">
                 <Label htmlFor="name" className="text-sm font-medium text-gray-700">
                   Name

@@ -12,9 +12,9 @@ interface KanbanColumnProps {
 
 export function KanbanColumn({ title, tasks, count }: KanbanColumnProps) {
   return (
-    <div className="flex-1 min-w-[260px] sm:min-w-[280px]">
-      <div className="mb-4">
-        <h3 className="text-sm font-semibold text-gray-700 mb-1">
+    <div className="flex-1 min-w-[240px] sm:min-w-[280px] flex-shrink-0">
+      <div className="mb-3 sm:mb-4">
+        <h3 className="text-xs sm:text-sm font-semibold text-gray-700 mb-1">
           {title} ({count})
         </h3>
       </div>

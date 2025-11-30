@@ -7,6 +7,7 @@ import { MobileMenu } from "@/components/layout/mobile-menu";
 import { KanbanColumn } from "@/components/kanban/kanban-column";
 import { format } from "date-fns";
 import { Skeleton } from "@/components/ui/skeleton";
+import { useMemo } from "react";
 
 function KanbanSkeleton() {
   return (
@@ -46,20 +47,26 @@ export default function DashboardPage() {
     });
   }
 
-  const dayName = format(new Date(), "EEEE");
+  const { dayName, fullDate } = useMemo(() => {
+    const now = new Date();
+    return {
+      dayName: format(now, "EEEE"),
+      fullDate: format(now, "d MMMM yyyy"),
+    };
+  }, []);
 
   return (
-    <div className="flex h-screen bg-gray-50">
+    <div className="flex h-screen bg-gray-50 overflow-hidden">
       <MobileMenu />
       <Sidebar />
-      <main className="flex-1 overflow-auto">
-        <div className="p-4 sm:p-6 lg:p-8">
-          <div className="mb-6">
-            <h1 className="text-2xl font-bold text-gray-900 mb-2">My Tasks</h1>
-            <p className="text-sm text-gray-600">
+      <main className="flex-1 overflow-auto min-w-0 md:pl-0 pl-16">
+        <div className="p-4 sm:p-6 lg:p-8 max-w-full">
+          <div className="mb-4 sm:mb-6">
+            <h1 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">My Tasks</h1>
+            <p className="text-xs sm:text-sm text-gray-600">
               <span className="text-green-600 font-medium">{dayName}</span>
               {", "}
-              {format(new Date(), "d MMMM yyyy")}
+              {fullDate}
             </p>
           </div>
 
@@ -74,7 +81,7 @@ export default function DashboardPage() {
           {isLoading ? (
             <KanbanSkeleton />
           ) : (
-            <div className="flex gap-6 overflow-x-auto pb-4 scrollbar-hide">
+            <div className="flex gap-4 sm:gap-6 overflow-x-auto pb-4 scrollbar-hide -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
               <KanbanColumn
                 title="To do"
                 status="todo"
