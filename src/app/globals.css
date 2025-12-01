@@ -76,6 +76,11 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  
+  --app-bg: #F6F8FA;
+  --badge-completed-bg: #F5F6F8;
+  --badge-completed-text: #DDDDDD;
+  --color-green: #64C882;
 }
 
 .dark {
@@ -119,4 +124,8 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+.bg-app {
+  background-color: var(--app-bg);
 }
