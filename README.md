@@ -31,9 +31,17 @@ This test is to evaluate:
    ```bash
    pnpm install
    ```
-3. Do all the tasks.
-4. Create PR to main and send the link to it back for review.
-5. Screen recordings can be provided any way.
+3. Create `.env.local` file in the root directory with the following:
+   ```
+   NEXT_PUBLIC_API_URL=https://683857ff2c55e01d184cee44.mockapi.io/api/v1
+   ```
+4. Run the development server:
+   ```bash
+   pnpm dev
+   ```
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+6. Create PR to main and send the link to it back for review.
+7. Screen recordings can be provided any way.
 
 ### Acceptance Criteria
 
