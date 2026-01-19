@@ -18,3 +18,9 @@ export type Task = {
 
   assignees: Assignee[];
 };
+
+export type ColumnData = {
+  id: TaskStatus;
+  title: string;
+  tasks: Task[];
+};
